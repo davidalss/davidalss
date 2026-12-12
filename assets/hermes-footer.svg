@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="900" height="58" fill="none">
   <defs>
-    <clipPath id="hfClip"><rect width="900" height="58" rx="6"/></clipPath>
+    <clipPath id="hfClip"><rect width="900" height="58" rx="8"/></clipPath>
   </defs>
   <style>
-    .ft { font: 400 12px Georgia, 'Times New Roman', serif; fill: #D9CFC1; letter-spacing: 0.4px; }
-    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #A69B8D; letter-spacing: 1.5px; }
+    .ft { font: 500 12px 'Segoe UI', sans-serif; fill: #D4D7EE; letter-spacing: 0.3px; }
+    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #6B8AFF; letter-spacing: 1.6px; }
   </style>
   <g clip-path="url(#hfClip)">
-    <rect width="900" height="58" fill="#17120E"/>
-    <rect x="0.75" y="0.75" width="898.5" height="56.5" rx="5.5" stroke="#2D241D" stroke-width="1.5"/>
-    <rect x="0" y="0" width="900" height="2" fill="#F37021" fill-opacity="0.85"/>
-    <text x="28" y="34" class="ft">Menos planilha manual, mais dado confiável em produção.</text>
-    <text x="688" y="33" class="fc">DAVID PEDRO · CURITIBA</text>
+    <rect width="900" height="58" fill="#0D0D1D"/>
+    <rect x="0.75" y="0.75" width="898.5" height="56.5" rx="7.5" stroke="#FAFAFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect x="0" y="0" width="900" height="2" fill="#0000F2"/>
+    <text x="28" y="34" class="ft">Python · SQL · Databricks · Lakehouse · Power BI · Qlik · RPA · Docker · CI/CD</text>
+    <text x="692" y="33" class="fc">DAVID PEDRO · CWB</text>
   </g>
 </svg>
