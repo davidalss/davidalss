@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect width="900" height="72" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .ft { font: 600 11px 'Cascadia Code', Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }
+    .fh { font: 700 11px 'Cascadia Code', Consolas, monospace; fill: #38BDF8; }
+    .b1 { animation: eq 1.4s ease-in-out infinite; transform-origin: bottom; }
+    .b2 { animation: eq 1.4s ease-in-out 0.25s infinite; transform-origin: bottom; }
+    .b3 { animation: eq 1.4s ease-in-out 0.5s infinite; transform-origin: bottom; }
+    .b4 { animation: eq 1.4s ease-in-out 0.75s infinite; transform-origin: bottom; }
+    @keyframes eq { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="72" fill="url(#fBg)"/>
+    <rect x="0" y="0" width="900" height="1.5" fill="url(#fLine)"/>
+    <rect x="0.75" y="0.75" width="898.5" height="70.5" rx="11.5" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Animated telemetry bars left -->
+    <g transform="translate(28, 25)">
+      <rect class="b1" x="0" y="0" width="3" height="22" rx="1.5" fill="#38BDF8"/>
+      <rect class="b2" x="7" y="0" width="3" height="22" rx="1.5" fill="#818CF8"/>
+      <rect class="b3" x="14" y="0" width="3" height="22" rx="1.5" fill="#34D399"/>
+      <rect class="b4" x="21" y="0" width="3" height="22" rx="1.5" fill="#38BDF8"/>
+    </g>
+
+    <text x="72" y="40" class="ft">DAVID PEDRO  //  DATA PIPELINES · LAKEHOUSE · AUTOMATION</text>
+    <text x="690" y="40" class="fh">CURITIBA - PR · BR</text>
+  </g>
+</svg>
