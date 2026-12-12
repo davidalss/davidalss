@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="900" height="58" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" fill="none">
   <defs>
-    <clipPath id="hfClip"><rect width="900" height="58" rx="8"/></clipPath>
+    <clipPath id="hfClip"><rect width="900" height="56" rx="10"/></clipPath>
   </defs>
   <style>
-    .ft { font: 500 12px 'Segoe UI', sans-serif; fill: #D4D7EE; letter-spacing: 0.3px; }
-    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #6B8AFF; letter-spacing: 1.6px; }
+    .ft { font: 500 11.5px 'Segoe UI', sans-serif; fill: #A1A1AA; letter-spacing: 0.2px; }
+    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #FAFAFA; letter-spacing: 1.5px; }
   </style>
   <g clip-path="url(#hfClip)">
-    <rect width="900" height="58" fill="#0D0D1D"/>
-    <rect x="0.75" y="0.75" width="898.5" height="56.5" rx="7.5" stroke="#FAFAFF" stroke-opacity="0.14" stroke-width="1.2"/>
-    <rect x="0" y="0" width="900" height="2" fill="#0000F2"/>
-    <text x="28" y="34" class="ft">Python · SQL · Databricks · Lakehouse · Power BI · Qlik · RPA · Docker · CI/CD</text>
-    <text x="692" y="33" class="fc">DAVID PEDRO · CWB</text>
+    <rect width="900" height="56" fill="#0A0A0A"/>
+    <rect x="0.75" y="0.75" width="898.5" height="54.5" rx="9.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+    <text x="28" y="33" class="ft">Python · SQL · Databricks · Lakehouse · Power BI · Qlik · RPA · Docker · CI/CD</text>
+    <text x="698" y="32" class="fc">DAVID PEDRO · CWB</text>
   </g>
 </svg>
