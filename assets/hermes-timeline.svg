@@ -1,38 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" fill="none">
   <defs>
-    <linearGradient id="tBg" x1="0" y1="0" x2="900" y2="225" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D0D1D"/>
-      <stop offset="100%" stop-color="#141428"/>
-    </linearGradient>
-    <clipPath id="tClip">
-      <rect width="900" height="225" rx="10"/>
-    </clipPath>
+    <clipPath id="tClip"><rect width="900" height="225" rx="12"/></clipPath>
   </defs>
 
   <style>
-    .sec { font: 600 10px 'Cascadia Code', Consolas, monospace; fill: #9EA4C8; letter-spacing: 2.6px; }
-    .yr { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #6B8AFF; letter-spacing: 0.8px; }
-    .role { font: 700 15.5px 'Segoe UI', sans-serif; fill: #FAFAFF; }
-    .place { font: 600 10.5px 'Segoe UI', sans-serif; fill: #A5A8C4; letter-spacing: 0.6px; }
-    .copy { font: 400 11.5px 'Segoe UI', sans-serif; fill: #B4B8D4; }
-    .glow-dot { animation: softPulse 2.6s ease-in-out infinite; }
+    .sec { font: 600 10px 'Cascadia Code', Consolas, monospace; fill: #71717A; letter-spacing: 2.4px; }
+    .yr { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #E4E4E7; letter-spacing: 0.6px; }
+    .role { font: 700 15.5px 'Segoe UI', sans-serif; fill: #FFFFFF; }
+    .place { font: 600 10.5px 'Segoe UI', sans-serif; fill: #A1A1AA; letter-spacing: 0.5px; }
+    .copy { font: 400 11.5px 'Segoe UI', sans-serif; fill: #A1A1AA; }
+    .glow-dot { animation: softPulse 2.8s ease-in-out infinite; }
     @keyframes softPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
   </style>
 
   <g clip-path="url(#tClip)">
-    <rect width="900" height="225" fill="url(#tBg)"/>
-    <rect x="0.75" y="0.75" width="898.5" height="223.5" rx="9.5" stroke="#FAFAFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="900" height="225" fill="#0A0A0A"/>
+    <rect x="0.75" y="0.75" width="898.5" height="223.5" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
 
-    <text x="36" y="34" class="sec">TRAJETÓRIA  //  2021 — ATUAL</text>
+    <text x="36" y="34" class="sec">TRAJETÓRIA · 2021 — ATUAL</text>
 
-    <line x1="36" y1="62" x2="864" y2="62" stroke="#FAFAFF" stroke-opacity="0.16" stroke-width="1.5"/>
-    <circle r="3.4" fill="#4F6BFF">
-      <animateMotion dur="4.8s" repeatCount="indefinite" path="M 36 62 L 864 62"/>
+    <line x1="36" y1="62" x2="864" y2="62" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.2"/>
+    <circle r="3" fill="#FFFFFF">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M 36 62 L 864 62"/>
     </circle>
 
-    <!-- Chapter 1 -->
     <g transform="translate(36, 62)">
-      <circle cx="6" cy="0" r="4.5" fill="#0D0D1D" stroke="#6B7299" stroke-width="2"/>
+      <circle cx="6" cy="0" r="4.5" fill="#0A0A0A" stroke="#71717A" stroke-width="1.8"/>
       <text x="0" y="28" class="yr">2021 — 2023</text>
       <text x="0" y="51" class="role">Qualidade &amp; Sistemas</text>
       <text x="0" y="69" class="place">AGP GROUP</text>
@@ -41,11 +34,10 @@
       <text x="0" y="126" class="copy">auditorias ISO 9001 e IATF 16949.</text>
     </g>
 
-    <line x1="306" y1="84" x2="306" y2="196" stroke="#FAFAFF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="306" y1="84" x2="306" y2="196" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
-    <!-- Chapter 2 -->
     <g transform="translate(328, 62)">
-      <circle cx="6" cy="0" r="4.5" fill="#0D0D1D" stroke="#4F6BFF" stroke-width="2"/>
+      <circle cx="6" cy="0" r="4.5" fill="#0A0A0A" stroke="#A1A1AA" stroke-width="1.8"/>
       <text x="0" y="28" class="yr">2023 — 2026</text>
       <text x="0" y="51" class="role">Automação &amp; BI</text>
       <text x="0" y="69" class="place">WAP · WAAW BY ALOK</text>
@@ -54,11 +46,10 @@
       <text x="0" y="126" class="copy">e Hall da Fama Q2 2025 / High Potential.</text>
     </g>
 
-    <line x1="598" y1="84" x2="598" y2="196" stroke="#FAFAFF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="598" y1="84" x2="598" y2="196" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
-    <!-- Chapter 3 -->
     <g transform="translate(620, 62)">
-      <circle cx="6" cy="0" r="5" fill="#0000F2" stroke="#6B8AFF" stroke-width="1.5" class="glow-dot"/>
+      <circle cx="6" cy="0" r="4.8" fill="#FFFFFF" class="glow-dot"/>
       <text x="0" y="28" class="yr">2026 — ATUAL</text>
       <text x="0" y="51" class="role">Analista de Dados Pleno</text>
       <text x="0" y="69" class="place">INDÚSTRIA · DADOS &amp; CUSTOS</text>
