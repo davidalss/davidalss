@@ -1,6 +1,6 @@
-### David Alisson Sarapião Pedro
+### David Pedro
 
-**Analista de Dados Pleno @ LG Electronics** · São José dos Pinhais, PR  
+**Analista de Dados Pleno** · Curitiba - PR  
 `SQL` · `Python` · `ETL / Lakehouse` · `Power BI` · `Qlik` · `RPA` · `APIs REST` · `Docker` · `CI/CD`
 
 ---
