@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" fill="none">
+  <defs>
+    <linearGradient id="hBg" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17120E"/>
+      <stop offset="60%" stop-color="#1D1712"/>
+      <stop offset="100%" stop-color="#14100C"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#F37021" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#F37021" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#F37021" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hClip">
+      <rect width="900" height="250" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font: 600 10.5px 'Segoe UI', -apple-system, sans-serif; fill: #A69B8D; letter-spacing: 3px; }
+    .serif-name { font: 400 52px Georgia, 'Times New Roman', serif; fill: #F5EFE6; letter-spacing: 1px; }
+    .subtitle { font: 500 14px 'Segoe UI', -apple-system, sans-serif; fill: #D9CFC1; letter-spacing: 0.4px; }
+    .lead { font: 400 12.5px 'Segoe UI', -apple-system, sans-serif; fill: #9C9082; }
+    .card-k { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #F37021; letter-spacing: 1.5px; }
+    .card-v { font: 400 13px Georgia, 'Times New Roman', serif; fill: #F5EFE6; }
+    .card-s { font: 400 10.5px 'Segoe UI', sans-serif; fill: #8E8275; }
+
+    .draw-line { stroke-dasharray: 220; stroke-dashoffset: 220; animation: draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards 0.2s; }
+    .breath { animation: breathe 3.6s ease-in-out infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <g clip-path="url(#hClip)">
+    <!-- Espresso leather canvas -->
+    <rect width="900" height="250" fill="url(#hBg)"/>
+    <rect width="900" height="250" fill="url(#warmGlow)"/>
+
+    <!-- Hermès signature left ribbon -->
+    <rect x="0" y="0" width="5" height="250" fill="#F37021"/>
+
+    <!-- Subtle saddle-stitch inner frame -->
+    <rect x="14" y="12" width="872" height="226" rx="4" stroke="#362B22" stroke-width="1" stroke-dasharray="4 4"/>
+    <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="7.5" stroke="#2D241D" stroke-width="1.5"/>
+
+    <!-- LEFT: Editorial Masthead -->
+    <text x="44" y="50" class="eyebrow">CURITIBA, PR  ·  DATA &amp; AUTOMATION</text>
+    <text x="42" y="114" class="serif-name">David Pedro</text>
+
+    <!-- Animated Hermès orange rule -->
+    <line class="draw-line" x1="44" y1="130" x2="264" y2="130" stroke="#F37021" stroke-width="2"/>
+
+    <text x="44" y="158" class="subtitle">Analista de Dados Pleno</text>
+    <text x="44" y="184" class="lead">Saí da rotina de chão de fábrica e qualidade industrial para construir</text>
+    <text x="44" y="203" class="lead">pipelines de dados, integrações via API e BI que realmente rodam em produção.</text>
+
+    <!-- RIGHT: Atelier Focus Plaque -->
+    <g transform="translate(572, 34)">
+      <rect width="290" height="182" rx="4" fill="#130F0C" stroke="#362B22" stroke-width="1"/>
+      <line x1="20" y1="0" x2="88" y2="0" stroke="#F37021" stroke-width="2"/>
+
+      <circle class="breath" cx="268" cy="22" r="3.5" fill="#F37021"/>
+
+      <text x="22" y="34" class="card-k">01 · ENGENHARIA &amp; DADOS</text>
+      <text x="22" y="53" class="card-v">Python, SQL &amp; Lakehouse</text>
+      <line x1="22" y1="67" x2="268" y2="67" stroke="#261E18" stroke-width="1"/>
+
+      <text x="22" y="88" class="card-k">02 · INTEGRAÇÃO &amp; RPA</text>
+      <text x="22" y="107" class="card-v">APIs REST, Playwright &amp; ERPs</text>
+      <line x1="22" y1="121" x2="268" y2="121" stroke="#261E18" stroke-width="1"/>
+
+      <text x="22" y="142" class="card-k">03 · BI &amp; PRODUÇÃO</text>
+      <text x="22" y="161" class="card-v">Power BI, Qlik, Docker &amp; CI/CD</text>
+    </g>
+  </g>
+</svg>
