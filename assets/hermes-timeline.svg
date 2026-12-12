@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" fill="none">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="900" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17120E"/>
+      <stop offset="100%" stop-color="#130F0C"/>
+    </linearGradient>
+    <clipPath id="tClip">
+      <rect width="900" height="225" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font: 600 10px 'Segoe UI', sans-serif; fill: #A69B8D; letter-spacing: 3px; }
+    .yr { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #F37021; letter-spacing: 0.8px; }
+    .role { font: 400 16px Georgia, 'Times New Roman', serif; fill: #F5EFE6; }
+    .place { font: 600 10.5px 'Segoe UI', sans-serif; fill: #B8ABA0; letter-spacing: 0.6px; }
+    .copy { font: 400 11.5px 'Segoe UI', sans-serif; fill: #9C9082; }
+    .glow-dot { animation: softPulse 3s ease-in-out infinite; }
+    @keyframes softPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <g clip-path="url(#tClip)">
+    <rect width="900" height="225" fill="url(#tBg)"/>
+    <rect x="0.75" y="0.75" width="898.5" height="223.5" rx="7.5" stroke="#2D241D" stroke-width="1.5"/>
+
+    <text x="36" y="34" class="sec">TRAJETÓRIA  ·  DE 2021 ATÉ HOJE</text>
+
+    <!-- Timeline spine -->
+    <line x1="36" y1="62" x2="864" y2="62" stroke="#332820" stroke-width="1.5"/>
+    <!-- Traveling subtle warm copper pulse -->
+    <circle r="3" fill="#F37021" opacity="0.85">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 36 62 L 864 62"/>
+    </circle>
+
+    <!-- Chapter 1: 2021 - 2023 -->
+    <g transform="translate(36, 62)">
+      <circle cx="6" cy="0" r="4.5" fill="#17120E" stroke="#8C7B6B" stroke-width="2"/>
+      <text x="0" y="28" class="yr">2021 — 2023</text>
+      <text x="0" y="51" class="role">Qualidade &amp; Sistemas</text>
+      <text x="0" y="69" class="place">AGP GLASS</text>
+      <text x="0" y="92" class="copy">Comecei no chão de fábrica cruzando dados</text>
+      <text x="0" y="109" class="copy">de produção no SAP, SAGA e Sênior.</text>
+      <text x="0" y="126" class="copy">Foi onde parei de aceitar relatório manual.</text>
+    </g>
+
+    <!-- Divider 1 -->
+    <line x1="306" y1="84" x2="306" y2="196" stroke="#261E18" stroke-width="1"/>
+
+    <!-- Chapter 2: 2023 - 2026 -->
+    <g transform="translate(328, 62)">
+      <circle cx="6" cy="0" r="4.5" fill="#17120E" stroke="#C86A32" stroke-width="2"/>
+      <text x="0" y="28" class="yr">2023 — 2026</text>
+      <text x="0" y="51" class="role">Automação &amp; BI</text>
+      <text x="0" y="69" class="place">FRESNOMAQ · WAP &amp; WAAW</text>
+      <text x="0" y="92" class="copy">Dashboards em Power BI e consultas SQL</text>
+      <text x="0" y="109" class="copy">que cortaram em 30% o tempo de análise</text>
+      <text x="0" y="126" class="copy">de não conformidades, mais apps internos.</text>
+    </g>
+
+    <!-- Divider 2 -->
+    <line x1="598" y1="84" x2="598" y2="196" stroke="#261E18" stroke-width="1"/>
+
+    <!-- Chapter 3: 2026 - Atual -->
+    <g transform="translate(620, 62)">
+      <circle cx="6" cy="0" r="5" fill="#F37021" class="glow-dot"/>
+      <text x="0" y="28" class="yr">2026 — ATUAL</text>
+      <text x="0" y="51" class="role">Analista de Dados Pleno</text>
+      <text x="0" y="69" class="place">INDÚSTRIA · DADOS &amp; CUSTOS</text>
+      <text x="0" y="92" class="copy">ETL/Lakehouse em Python e SQL, migração</text>
+      <text x="0" y="109" class="copy">de RPA para APIs REST, BI no Qlik e Power BI,</text>
+      <text x="0" y="126" class="copy">tudo rodando em Docker e CI/CD.</text>
+    </g>
+  </g>
+</svg>
