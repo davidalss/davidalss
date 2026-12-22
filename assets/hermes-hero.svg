@@ -1,60 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" fill="none">
   <defs>
-    <clipPath id="hClip"><rect width="900" height="250" rx="12"/></clipPath>
+    <clipPath id="hClip"><rect width="900" height="260" rx="14"/></clipPath>
+    <linearGradient id="amberText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="52%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.38"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="76%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#060606" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F59E0B" fill-opacity="0.13"/>
+    </pattern>
   </defs>
 
   <style>
-    .eyebrow { font: 500 11px 'Cascadia Code', Consolas, monospace; fill: #A1A1AA; letter-spacing: 2.2px; }
-    .hero-name { font: 700 48px 'Segoe UI', -apple-system, sans-serif; fill: #FFFFFF; letter-spacing: -1.2px; }
-    .subtitle { font: 500 14.5px 'Segoe UI', -apple-system, sans-serif; fill: #E4E4E7; }
-    .lead { font: 400 12.5px 'Segoe UI', -apple-system, sans-serif; fill: #A1A1AA; }
-    .card-k { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #71717A; letter-spacing: 1.4px; }
-    .card-v { font: 600 13px 'Segoe UI', sans-serif; fill: #FAFAFA; }
-    .draw-line { stroke-dasharray: 180; stroke-dashoffset: 180; animation: draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards 0.2s; }
-    .breath { animation: breathe 3s ease-in-out infinite; }
+    .eyebrow { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #FBBF24; letter-spacing: 2px; }
+    .hero-name { font: 800 46px 'Segoe UI', -apple-system, sans-serif; fill: #F5F5F4; letter-spacing: -1.4px; }
+    .subtitle { font: 600 14.5px 'Segoe UI', -apple-system, sans-serif; fill: #E7E5E4; }
+    .lead { font: 400 12.5px 'Segoe UI', -apple-system, sans-serif; fill: #A8A29E; }
+    .card-k { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #F59E0B; letter-spacing: 1.4px; }
+    .card-v { font: 600 13px 'Segoe UI', sans-serif; fill: #F5F5F4; }
+    .draw-line { stroke-dasharray: 210; stroke-dashoffset: 210; animation: draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards 0.2s; }
+    .breath { animation: breathe 2.8s ease-in-out infinite; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
-    @keyframes breathe { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.25; } }
+    @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
   </style>
 
   <g clip-path="url(#hClip)">
-    <rect width="900" height="250" fill="#050505"/>
-
-    <!-- Subtle monochrome wave lines matching nayetdet.dev -->
-    <g stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1">
-      <path d="M -40 30 C 200 5, 420 55, 680 22 C 800 8, 860 35, 940 18"/>
-      <path d="M -40 72 C 200 47, 420 97, 680 64 C 800 50, 860 77, 940 60"/>
-      <path d="M -40 114 C 200 89, 420 139, 680 106 C 800 92, 860 119, 940 102"/>
-      <path d="M -40 156 C 200 131, 420 181, 680 148 C 800 134, 860 161, 940 144"/>
-      <path d="M -40 198 C 200 173, 420 223, 680 190 C 800 176, 860 203, 940 186"/>
-      <path d="M -40 240 C 200 215, 420 265, 680 232 C 800 218, 860 245, 940 228"/>
-    </g>
-
-    <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+    <rect width="900" height="260" fill="#060606"/>
+    <rect width="900" height="260" fill="url(#dotGrid)"/>
+    <rect width="900" height="260" fill="url(#topGlow)"/>
+    <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="13.5" stroke="url(#borderGlow)" stroke-width="1.3"/>
 
     <!-- LEFT -->
-    <text x="44" y="48" class="eyebrow">CURITIBA, PR · DATA ANALYTICS &amp; AI</text>
-    <text x="42" y="108" class="hero-name">David Alisson</text>
-    <line class="draw-line" x1="44" y1="124" x2="224" y2="124" stroke="#F59E0B" stroke-width="2"/>
+    <text x="44" y="50" class="eyebrow">CURITIBA, PR · DADOS, APIS &amp; IA</text>
+    <text x="42" y="108" class="hero-name">David <tspan fill="url(#amberText)">Alisson</tspan></text>
+    <line class="draw-line" x1="44" y1="126" x2="254" y2="126" stroke="url(#amberText)" stroke-width="2.2" stroke-linecap="round"/>
 
-    <text x="44" y="152" class="subtitle">Analista de Dados Pleno</text>
-    <text x="44" y="178" class="lead">Banco de dados central, pipelines ETL em Python e SQL, APIs REST,</text>
-    <text x="44" y="197" class="lead">assistentes com LLM e RAG, Power BI/Qlik e Docker com CI/CD.</text>
+    <text x="44" y="156" class="subtitle">Analista de Dados Pleno @ LG Electronics</text>
+    <text x="44" y="182" class="lead">Banco de dados central em MySQL, pipelines de ETL em Python e SQL,</text>
+    <text x="44" y="202" class="lead">APIs REST, dashboards em Power BI e Qlik e LLMs com RAG determinístico.</text>
+    <text x="44" y="230" class="eyebrow" style="fill:#78716C; font-size:10px; letter-spacing:1.2px;">DAVIDALISSON.VERCEL.APP</text>
 
-    <!-- RIGHT: Minimal Monochrome Focus Card -->
-    <g transform="translate(566, 34)">
-      <rect width="296" height="182" rx="10" fill="#0F0F0F" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <circle class="breath" cx="274" cy="22" r="3.4" fill="#F59E0B"/>
+    <!-- RIGHT: Focus Telemetry Card -->
+    <g transform="translate(556, 34)">
+      <rect width="306" height="192" rx="12" fill="#0D0C0B" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.24" stroke-width="1"/>
+      <circle class="breath" cx="282" cy="24" r="3.6" fill="#F59E0B"/>
 
-      <text x="22" y="34" class="card-k">01 · DADOS &amp; ETL</text>
-      <text x="22" y="53" class="card-v">Python, SQL &amp; Banco Central</text>
-      <line x1="22" y1="67" x2="274" y2="67" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <text x="22" y="36" class="card-k">01 · BANCO CENTRAL &amp; ETL</text>
+      <text x="22" y="56" class="card-v">MySQL, Python, SQL &amp; Pandas</text>
+      <line x1="22" y1="71" x2="284" y2="71" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
-      <text x="22" y="88" class="card-k">02 · IA &amp; APIS</text>
-      <text x="22" y="107" class="card-v">LLM, RAG, REST &amp; Playwright</text>
-      <line x1="22" y1="121" x2="274" y2="121" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <text x="22" y="93" class="card-k">02 · IA APLICADA (LLM + RAG)</text>
+      <text x="22" y="113" class="card-v">Grounding Determinístico em SQL</text>
+      <line x1="22" y1="128" x2="284" y2="128" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
-      <text x="22" y="142" class="card-k">03 · BI &amp; DEVOPS</text>
-      <text x="22" y="161" class="card-v">Power BI, Qlik, Docker &amp; CI/CD</text>
+      <text x="22" y="150" class="card-k">03 · BI, APIS &amp; ENTREGA</text>
+      <text x="22" y="170" class="card-v">Power BI, Qlik, FastAPI &amp; Docker</text>
     </g>
   </g>
 </svg>

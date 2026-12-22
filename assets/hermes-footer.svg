@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="900" height="58" fill="none">
   <defs>
-    <clipPath id="hfClip"><rect width="900" height="56" rx="10"/></clipPath>
+    <clipPath id="hfClip"><rect width="900" height="58" rx="11"/></clipPath>
+    <linearGradient id="ftBorder" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.35"/>
+    </linearGradient>
   </defs>
   <style>
-    .ft { font: 500 11.5px 'Segoe UI', sans-serif; fill: #A1A1AA; letter-spacing: 0.2px; }
-    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #F59E0B; letter-spacing: 1.5px; }
+    .ft { font: 500 11.5px 'Segoe UI', sans-serif; fill: #A8A29E; letter-spacing: 0.2px; }
+    .fc { font: 700 10px 'Cascadia Code', Consolas, monospace; fill: #FBBF24; letter-spacing: 1.5px; }
   </style>
   <g clip-path="url(#hfClip)">
-    <rect width="900" height="56" fill="#0A0A0A"/>
-    <rect x="0.75" y="0.75" width="898.5" height="54.5" rx="9.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
-    <text x="28" y="33" class="ft">Python · SQL · ETL · LLM &amp; RAG · Power BI · Qlik · APIs REST · Docker · CI/CD</text>
-    <text x="682" y="32" class="fc">DAVID ALISSON · CWB</text>
+    <rect width="900" height="58" fill="#080707"/>
+    <rect x="0.75" y="0.75" width="898.5" height="56.5" rx="10.5" stroke="url(#ftBorder)" stroke-width="1.2"/>
+    <text x="28" y="34" class="ft">Python · SQL · MySQL · ETL · LLMs &amp; RAG · Power BI · Qlik · FastAPI · Docker · CI/CD</text>
+    <text x="678" y="33" class="fc">DAVID ALISSON · CWB</text>
   </g>
 </svg>

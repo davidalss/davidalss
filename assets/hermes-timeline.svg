@@ -1,61 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" fill="none">
   <defs>
-    <clipPath id="tClip"><rect width="900" height="225" rx="12"/></clipPath>
+    <clipPath id="tClip"><rect width="900" height="228" rx="12"/></clipPath>
+    <linearGradient id="trackGrad" x1="36" y1="0" x2="864" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.75"/>
+    </linearGradient>
   </defs>
 
   <style>
-    .sec { font: 600 10px 'Cascadia Code', Consolas, monospace; fill: #71717A; letter-spacing: 2.4px; }
-    .yr { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #E4E4E7; letter-spacing: 0.6px; }
-    .role { font: 700 15.5px 'Segoe UI', sans-serif; fill: #FFFFFF; }
-    .place { font: 600 10.5px 'Segoe UI', sans-serif; fill: #A1A1AA; letter-spacing: 0.5px; }
-    .copy { font: 400 11.5px 'Segoe UI', sans-serif; fill: #A1A1AA; }
+    .sec { font: 600 10px 'Cascadia Code', Consolas, monospace; fill: #F59E0B; letter-spacing: 2.2px; }
+    .yr { font: 600 10.5px 'Cascadia Code', Consolas, monospace; fill: #FDE68A; letter-spacing: 0.6px; }
+    .role { font: 700 15.5px 'Segoe UI', sans-serif; fill: #F5F5F4; }
+    .place { font: 600 10.5px 'Segoe UI', sans-serif; fill: #A8A29E; letter-spacing: 0.5px; }
+    .copy { font: 400 11.5px 'Segoe UI', sans-serif; fill: #A8A29E; }
     .glow-dot { animation: softPulse 2.8s ease-in-out infinite; }
     @keyframes softPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
   </style>
 
   <g clip-path="url(#tClip)">
-    <rect width="900" height="225" fill="#0A0A0A"/>
-    <rect x="0.75" y="0.75" width="898.5" height="223.5" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+    <rect width="900" height="228" fill="#080707"/>
+    <rect x="0.75" y="0.75" width="898.5" height="226.5" rx="11.5" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="1.2"/>
 
-    <text x="36" y="34" class="sec">TRAJETÓRIA · 2021 — ATUAL</text>
+    <text x="36" y="34" class="sec">TRAJETÓRIA · 2021 ATÉ O MOMENTO</text>
 
-    <line x1="36" y1="62" x2="864" y2="62" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.2"/>
-    <circle r="3.2" fill="#F59E0B">
+    <line x1="36" y1="62" x2="864" y2="62" stroke="url(#trackGrad)" stroke-width="1.4"/>
+    <circle r="3.4" fill="#FBBF24">
       <animateMotion dur="5s" repeatCount="indefinite" path="M 36 62 L 864 62"/>
     </circle>
 
     <g transform="translate(36, 62)">
-      <circle cx="6" cy="0" r="4.5" fill="#0A0A0A" stroke="#71717A" stroke-width="1.8"/>
-      <text x="0" y="28" class="yr">2021 — 2023</text>
-      <text x="0" y="51" class="role">Dados &amp; Sistemas</text>
+      <circle cx="6" cy="0" r="4.5" fill="#080707" stroke="#78716C" stroke-width="1.8"/>
+      <text x="0" y="28" class="yr">2021 a 2023</text>
+      <text x="0" y="51" class="role">Dados e Sistemas</text>
       <text x="0" y="69" class="place">AGP GROUP</text>
-      <text x="0" y="92" class="copy">Automação de relatórios e indicadores cruzando</text>
+      <text x="0" y="92" class="copy">Automação de relatórios operacionais cruzando</text>
       <text x="0" y="109" class="copy">dados de produção em SAP, SAGA e Sênior,</text>
-      <text x="0" y="126" class="copy">apoiando decisões operacionais e auditorias.</text>
+      <text x="0" y="126" class="copy">acelerando o acompanhamento diário.</text>
     </g>
 
-    <line x1="306" y1="84" x2="306" y2="196" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="306" y1="84" x2="306" y2="198" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
     <g transform="translate(328, 62)">
-      <circle cx="6" cy="0" r="4.5" fill="#0A0A0A" stroke="#A1A1AA" stroke-width="1.8"/>
-      <text x="0" y="28" class="yr">2023 — 2026</text>
-      <text x="0" y="51" class="role">Automação &amp; BI</text>
+      <circle cx="6" cy="0" r="4.5" fill="#080707" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.8"/>
+      <text x="0" y="28" class="yr">2023 a 2026</text>
+      <text x="0" y="51" class="role">Automação, BI e Sistemas</text>
       <text x="0" y="69" class="place">WAP · WAAW BY ALOK</text>
       <text x="0" y="92" class="copy">Automação de análises manuais (-30% no tempo)</text>
-      <text x="0" y="109" class="copy">com Power BI + SQL, portal interno e APIs;</text>
-      <text x="0" y="126" class="copy">Hall da Fama Q2 2025 e High Potential.</text>
+      <text x="0" y="109" class="copy">com Power BI e SQL, portal interno e APIs,</text>
+      <text x="0" y="126" class="copy">Hall da Fama e High Potential em 2025.</text>
     </g>
 
-    <line x1="598" y1="84" x2="598" y2="196" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="598" y1="84" x2="598" y2="198" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
     <g transform="translate(620, 62)">
       <circle cx="6" cy="0" r="4.8" fill="#F59E0B" class="glow-dot"/>
-      <text x="0" y="28" class="yr">2026 — ATUAL</text>
+      <text x="0" y="28" class="yr">2026 até o momento</text>
       <text x="0" y="51" class="role">Analista de Dados Pleno</text>
-      <text x="0" y="69" class="place">LG ELECTRONICS · DADOS &amp; IA</text>
-      <text x="0" y="92" class="copy">Banco central e ETL em Python/SQL, APIs REST,</text>
-      <text x="0" y="109" class="copy">assistente com LLM/RAG, BI (Power BI e Qlik)</text>
-      <text x="0" y="126" class="copy">e serviços em Docker com CI/CD.</text>
+      <text x="0" y="69" class="place">LG ELECTRONICS · DADOS E IA</text>
+      <text x="0" y="92" class="copy">Banco central em MySQL, ETL em Python e SQL,</text>
+      <text x="0" y="109" class="copy">APIs REST, assistente com LLM/RAG determinístico,</text>
+      <text x="0" y="126" class="copy">Power BI, Qlik, Docker e CI/CD.</text>
     </g>
   </g>
 </svg>

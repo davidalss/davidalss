@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" fill="none">
+  <defs>
+    <clipPath id="pClip"><rect width="900" height="132" rx="12"/></clipPath>
+    <linearGradient id="ambLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .val { font: 800 28px 'Cascadia Code', Consolas, monospace; fill: #FBBF24; }
+    .lbl { font: 600 12.5px 'Segoe UI', sans-serif; fill: #F5F5F4; }
+    .sub { font: 400 10.5px 'Segoe UI', sans-serif; fill: #A8A29E; }
+  </style>
+
+  <g clip-path="url(#pClip)">
+    <rect width="900" height="132" fill="#080707"/>
+    <rect x="0.75" y="0.75" width="898.5" height="130.5" rx="11.5" stroke="url(#ambLine)" stroke-width="1.2"/>
+
+    <!-- Card 1 -->
+    <g transform="translate(26, 24)">
+      <text x="0" y="28" class="val">-30%</text>
+      <text x="0" y="54" class="lbl">Tempo de análise</text>
+      <text x="0" y="73" class="sub">Rotinas manuais automatizadas</text>
+      <text x="0" y="88" class="sub">com SQL e Power BI na WAP</text>
+    </g>
+
+    <line x1="230" y1="22" x2="230" y2="110" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Card 2 -->
+    <g transform="translate(252, 24)">
+      <text x="0" y="28" class="val">RAG</text>
+      <text x="0" y="54" class="lbl">LLM + Grounding SQL</text>
+      <text x="0" y="73" class="sub">Assistente interno conectado</text>
+      <text x="0" y="88" class="sub">direto aos dados reais da base</text>
+    </g>
+
+    <line x1="456" y1="22" x2="456" y2="110" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Card 3 -->
+    <g transform="translate(478, 24)">
+      <text x="0" y="28" class="val">3</text>
+      <text x="0" y="54" class="lbl">Indústrias em produção</text>
+      <text x="0" y="73" class="sub">LG Electronics, WAP e AGP</text>
+      <text x="0" y="88" class="sub">Hall da Fama &amp; High Potential</text>
+    </g>
+
+    <line x1="682" y1="22" x2="682" y2="110" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Card 4 -->
+    <g transform="translate(704, 24)">
+      <text x="0" y="28" class="val">2x</text>
+      <text x="0" y="54" class="lbl">Databricks Academy</text>
+      <text x="0" y="73" class="sub">Fundamentals &amp; GenAI (2026)</text>
+      <text x="0" y="88" class="sub">Certificações oficiais</text>
+    </g>
+  </g>
+</svg>
