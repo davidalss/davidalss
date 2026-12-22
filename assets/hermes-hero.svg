@@ -32,25 +32,25 @@
     <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
 
     <!-- LEFT -->
-    <text x="44" y="48" class="eyebrow">CURITIBA, PR · DATA ANALYTICS</text>
-    <text x="42" y="108" class="hero-name">David Pedro</text>
-    <line class="draw-line" x1="44" y1="124" x2="224" y2="124" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="44" y="48" class="eyebrow">CURITIBA, PR · DATA ANALYTICS &amp; AI</text>
+    <text x="42" y="108" class="hero-name">David Alisson</text>
+    <line class="draw-line" x1="44" y1="124" x2="224" y2="124" stroke="#F59E0B" stroke-width="2"/>
 
     <text x="44" y="152" class="subtitle">Analista de Dados Pleno</text>
-    <text x="44" y="178" class="lead">Pipelines ETL/ELT, arquitetura Lakehouse, integrações via APIs REST,</text>
-    <text x="44" y="197" class="lead">dashboards em Power BI e Qlik e containers Docker com CI/CD.</text>
+    <text x="44" y="178" class="lead">Banco de dados central, pipelines ETL em Python e SQL, APIs REST,</text>
+    <text x="44" y="197" class="lead">assistentes com LLM e RAG, Power BI/Qlik e Docker com CI/CD.</text>
 
     <!-- RIGHT: Minimal Monochrome Focus Card -->
     <g transform="translate(566, 34)">
       <rect width="296" height="182" rx="10" fill="#0F0F0F" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <circle class="breath" cx="274" cy="22" r="3.2" fill="#FFFFFF"/>
+      <circle class="breath" cx="274" cy="22" r="3.4" fill="#F59E0B"/>
 
-      <text x="22" y="34" class="card-k">01 · DATA &amp; LAKEHOUSE</text>
-      <text x="22" y="53" class="card-v">Python, SQL &amp; Databricks</text>
+      <text x="22" y="34" class="card-k">01 · DADOS &amp; ETL</text>
+      <text x="22" y="53" class="card-v">Python, SQL &amp; Banco Central</text>
       <line x1="22" y1="67" x2="274" y2="67" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
-      <text x="22" y="88" class="card-k">02 · RPA &amp; APIS</text>
-      <text x="22" y="107" class="card-v">Playwright, REST &amp; ERPs</text>
+      <text x="22" y="88" class="card-k">02 · IA &amp; APIS</text>
+      <text x="22" y="107" class="card-v">LLM, RAG, REST &amp; Playwright</text>
       <line x1="22" y1="121" x2="274" y2="121" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
       <text x="22" y="142" class="card-k">03 · BI &amp; DEVOPS</text>

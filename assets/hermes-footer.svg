@@ -4,12 +4,12 @@
   </defs>
   <style>
     .ft { font: 500 11.5px 'Segoe UI', sans-serif; fill: #A1A1AA; letter-spacing: 0.2px; }
-    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #FAFAFA; letter-spacing: 1.5px; }
+    .fc { font: 600 9.5px 'Cascadia Code', Consolas, monospace; fill: #F59E0B; letter-spacing: 1.5px; }
   </style>
   <g clip-path="url(#hfClip)">
     <rect width="900" height="56" fill="#0A0A0A"/>
     <rect x="0.75" y="0.75" width="898.5" height="54.5" rx="9.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
-    <text x="28" y="33" class="ft">Python · SQL · Databricks · Lakehouse · Power BI · Qlik · RPA · Docker · CI/CD</text>
-    <text x="698" y="32" class="fc">DAVID PEDRO · CWB</text>
+    <text x="28" y="33" class="ft">Python · SQL · ETL · LLM &amp; RAG · Power BI · Qlik · APIs REST · Docker · CI/CD</text>
+    <text x="682" y="32" class="fc">DAVID ALISSON · CWB</text>
   </g>
 </svg>
